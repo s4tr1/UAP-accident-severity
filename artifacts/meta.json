@@ -1,0 +1,271 @@
+{
+  "title": "Prediksi Tingkat Keparahan Dampak Kecelakaan Lalu Lintas (MLP & TabNet + SHAP)",
+  "dataset": "US Accidents (Moosavi et al.) \u2014 https://www.kaggle.com/datasets/sobhanmoosavi/us-accidents",
+  "raw_features": [
+    "lat",
+    "lng",
+    "temperature_f",
+    "humidity",
+    "pressure_in",
+    "visibility_mi",
+    "wind_speed_mph",
+    "precip_in",
+    "hour",
+    "dayofweek",
+    "month",
+    "amenity",
+    "bump",
+    "crossing",
+    "give_way",
+    "junction",
+    "no_exit",
+    "railway",
+    "roundabout",
+    "station",
+    "stop",
+    "traffic_calming",
+    "traffic_signal",
+    "weather_group",
+    "wind_dir",
+    "sunrise_sunset"
+  ],
+  "num_features": [
+    "lat",
+    "lng",
+    "temperature_f",
+    "humidity",
+    "pressure_in",
+    "visibility_mi",
+    "wind_speed_mph",
+    "precip_in",
+    "hour",
+    "dayofweek",
+    "month"
+  ],
+  "flag_features": [
+    "amenity",
+    "bump",
+    "crossing",
+    "give_way",
+    "junction",
+    "no_exit",
+    "railway",
+    "roundabout",
+    "station",
+    "stop",
+    "traffic_calming",
+    "traffic_signal"
+  ],
+  "cat_features": [
+    "weather_group",
+    "wind_dir",
+    "sunrise_sunset"
+  ],
+  "model_features": [
+    "lat",
+    "lng",
+    "temperature_f",
+    "humidity",
+    "pressure_in",
+    "visibility_mi",
+    "wind_speed_mph",
+    "precip_in",
+    "hour",
+    "dayofweek",
+    "month",
+    "weather_group_Clear",
+    "weather_group_Cloudy",
+    "weather_group_Fog/Haze",
+    "weather_group_Other",
+    "weather_group_Rain",
+    "weather_group_Snow/Ice",
+    "weather_group_Thunderstorm",
+    "weather_group_Unknown",
+    "wind_dir_Calm",
+    "wind_dir_E",
+    "wind_dir_ENE",
+    "wind_dir_ESE",
+    "wind_dir_N",
+    "wind_dir_NE",
+    "wind_dir_NNE",
+    "wind_dir_NNW",
+    "wind_dir_NW",
+    "wind_dir_S",
+    "wind_dir_SE",
+    "wind_dir_SSE",
+    "wind_dir_SSW",
+    "wind_dir_SW",
+    "wind_dir_Unknown",
+    "wind_dir_Variable",
+    "wind_dir_W",
+    "wind_dir_WNW",
+    "wind_dir_WSW",
+    "sunrise_sunset_Day",
+    "sunrise_sunset_Night",
+    "sunrise_sunset_Unknown",
+    "amenity",
+    "bump",
+    "crossing",
+    "give_way",
+    "junction",
+    "no_exit",
+    "railway",
+    "roundabout",
+    "station",
+    "stop",
+    "traffic_calming",
+    "traffic_signal"
+  ],
+  "class_names": [
+    "Severity 1",
+    "Severity 2",
+    "Severity 3",
+    "Severity 4"
+  ],
+  "cat_options": {
+    "weather_group": [
+      "Clear",
+      "Cloudy",
+      "Fog/Haze",
+      "Other",
+      "Rain",
+      "Snow/Ice",
+      "Thunderstorm",
+      "Unknown"
+    ],
+    "wind_dir": [
+      "Calm",
+      "E",
+      "ENE",
+      "ESE",
+      "N",
+      "NE",
+      "NNE",
+      "NNW",
+      "NW",
+      "S",
+      "SE",
+      "SSE",
+      "SSW",
+      "SW",
+      "Unknown",
+      "Variable",
+      "W",
+      "WNW",
+      "WSW"
+    ],
+    "sunrise_sunset": [
+      "Day",
+      "Night",
+      "Unknown"
+    ]
+  },
+  "num_stats": {
+    "lat": {
+      "min": 24.569963,
+      "max": 48.994,
+      "median": 36.638563500000004
+    },
+    "lng": {
+      "min": -124.433993,
+      "max": -67.841889,
+      "median": -86.063606
+    },
+    "temperature_f": {
+      "min": -89.0,
+      "max": 114.0,
+      "median": 66.0
+    },
+    "humidity": {
+      "min": 1.0,
+      "max": 100.0,
+      "median": 68.0
+    },
+    "pressure_in": {
+      "min": 0.3,
+      "max": 38.69,
+      "median": 29.81
+    },
+    "visibility_mi": {
+      "min": 0.0,
+      "max": 80.0,
+      "median": 10.0
+    },
+    "wind_speed_mph": {
+      "min": 0.0,
+      "max": 518.0,
+      "median": 7.0
+    },
+    "precip_in": {
+      "min": 0.0,
+      "max": 10.02,
+      "median": 0.0
+    },
+    "hour": {
+      "min": 0.0,
+      "max": 23.0,
+      "median": 12.0
+    },
+    "dayofweek": {
+      "min": 0.0,
+      "max": 6.0,
+      "median": 3.0
+    },
+    "month": {
+      "min": 1.0,
+      "max": 12.0,
+      "median": 6.0
+    }
+  },
+  "mlp_config": "baseline (256-128-64, d=0.3, lr=1e-3)",
+  "best_model": "MLP",
+  "cap_per_class": 50000,
+  "n_rows_used": 200000,
+  "total_rows_original": 7728394,
+  "metrics": {
+    "MLP": {
+      "Accuracy": 0.5944,
+      "Precision (macro)": 0.5861,
+      "Recall (macro)": 0.5944,
+      "F1 (macro)": 0.5859,
+      "F1 (weighted)": 0.5859,
+      "ROC-AUC (OvR)": 0.8276,
+      "Waktu latih (dtk)": 299.9477,
+      "Parameter": 204228,
+      "Latensi (ms/baris)": 0.1194
+    },
+    "TabNet": {
+      "Accuracy": 0.5693,
+      "Precision (macro)": 0.5584,
+      "Recall (macro)": 0.5693,
+      "F1 (macro)": 0.5585,
+      "F1 (weighted)": 0.5585,
+      "ROC-AUC (OvR)": 0.8131,
+      "Waktu latih (dtk)": 430.2985,
+      "Parameter": 54074,
+      "Latensi (ms/baris)": 0.045
+    },
+    "MLP (tuned)": {
+      "Accuracy": 0.5944,
+      "Precision (macro)": 0.5861,
+      "Recall (macro)": 0.5944,
+      "F1 (macro)": 0.5859,
+      "F1 (weighted)": 0.5859,
+      "ROC-AUC (OvR)": 0.8276,
+      "Waktu latih (dtk)": 299.9477,
+      "Parameter": 204228,
+      "Latensi (ms/baris)": 0.1372
+    },
+    "Ensemble (MLP+TabNet)": {
+      "Accuracy": 0.5928,
+      "Precision (macro)": 0.5831,
+      "Recall (macro)": 0.5928,
+      "F1 (macro)": 0.5827,
+      "F1 (weighted)": 0.5827,
+      "ROC-AUC (OvR)": 0.8288,
+      "Waktu latih (dtk)": 730.2462,
+      "Parameter": 258302,
+      "Latensi (ms/baris)": 0.1318
+    }
+  }
+}

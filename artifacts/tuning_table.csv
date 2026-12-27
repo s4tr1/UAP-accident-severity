@@ -1,0 +1,4 @@
+Konfigurasi,Val F1 (macro),Val Accuracy,Parameter,Waktu (dtk)
+"baseline (256-128-64, d=0.3, lr=1e-3)",0.5846,0.5928,204228,299.9477
+"lebar (512-256-128, d=0.3, lr=1e-3)",0.5755,0.5847,195972,130.5429
+"ringkas (128-64, d=0.2, lr=2e-3)",0.5709,0.581,16196,51.7994

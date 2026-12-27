@@ -1,0 +1,328 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap");
+
+:root {
+  --bg: #0a0c10;
+  --card: #121820;
+  --line: #222c3a;
+  --txt: #e6edf3;
+  --mut: #8b98a9;
+  --g: #4ade80;
+  --c: #22d3ee;
+  --o: #f59e0b;
+  --r: #ff6b6b;
+}
+
+.stApp {
+  background: radial-gradient(1100px 520px at 8% -8%, #0f1d16 0%, transparent 60%), var(--bg);
+  color: var(--txt);
+  font-family: "Inter", sans-serif;
+}
+
+header[data-testid="stHeader"],
+[data-testid="stSidebar"],
+[data-testid="stToolbar"],
+#MainMenu,
+footer {
+  display: none !important;
+}
+
+.block-container {
+  max-width: 1600px;
+  padding: 1rem 1.2rem 3rem;
+}
+
+.g { color: var(--g); }
+.c { color: var(--c); }
+.o { color: var(--o); }
+.r { color: var(--r); }
+.m { color: var(--mut); }
+
+.kick {
+  font-family: "JetBrains Mono", monospace;
+  font-size: 0.72rem !important;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  color: var(--mut);
+  margin: 0;
+}
+
+.ttl {
+  font-size: 1.22rem;
+  font-weight: 600;
+  margin: 0.15rem 0 0.35rem;
+}
+
+.sub {
+  color: var(--mut);
+  font-size: 0.86rem;
+  line-height: 1.45;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-weight: 700;
+  font-size: 1.05rem;
+}
+
+.brand i {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  border: 1px solid #1f6b3a;
+  background: #11261a;
+  display: inline-block;
+  position: relative;
+}
+
+.brand i::after {
+  content: "";
+  position: absolute;
+  inset: 9px;
+  border: 2px solid var(--g);
+  border-radius: 3px;
+  transform: rotate(45deg);
+}
+
+.brand small {
+  font-family: "JetBrains Mono", monospace;
+  font-weight: 400;
+  color: var(--mut);
+  letter-spacing: 0.06em;
+}
+
+.badge {
+  display: inline-block;
+  font-family: "JetBrains Mono", monospace;
+  font-size: 0.78rem;
+  color: var(--g);
+  background: #11261a;
+  border: 1px solid #1f6b3a;
+  padding: 0.35rem 0.8rem;
+  border-radius: 999px;
+}
+
+.badge::before {
+  content: "";
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--g);
+  margin-right: 0.5rem;
+}
+
+.strip {
+  display: flex;
+  justify-content: space-between;
+  gap: 0.5rem;
+  font-family: "JetBrains Mono", monospace;
+  font-size: 0.8rem;
+  color: var(--mut);
+  border: 1px solid var(--line);
+  background: #0f141b;
+  border-radius: 8px;
+  padding: 0.5rem 0.8rem;
+  margin: 0.2rem 0 0.6rem;
+}
+
+.metric-row {
+  display: flex;
+  justify-content: space-between;
+  font-family: "JetBrains Mono", monospace;
+  font-size: 0.82rem;
+  padding: 0.2rem 0;
+  color: var(--mut);
+}
+
+.metric-row b {
+  color: var(--txt);
+  font-weight: 500;
+}
+
+.kpi-val {
+  font-family: "JetBrains Mono", monospace;
+  font-size: 1.7rem;
+  font-weight: 700;
+  line-height: 1.1;
+}
+
+.kpi-val small {
+  font-size: 0.75rem;
+  font-weight: 400;
+  color: var(--mut);
+  margin-left: 0.4rem;
+}
+
+.warn {
+  font-family: "JetBrains Mono", monospace;
+  font-size: 0.78rem !important;
+  color: var(--o);
+}
+
+div[role="radiogroup"] {
+  gap: 0.3rem;
+  flex-wrap: wrap;
+}
+
+div[role="radiogroup"] label {
+  background: transparent;
+  border: 1px solid transparent;
+  border-radius: 10px;
+  padding: 0.3rem 0.85rem;
+  margin: 0;
+  font-family: "JetBrains Mono", monospace;
+  font-size: 0.82rem;
+  color: var(--mut);
+  cursor: pointer;
+}
+
+div[role="radiogroup"] label > div > div:first-child {
+  display: none;
+}
+
+div[role="radiogroup"] label[data-selected="true"] {
+  background: #11261a;
+  border-color: #1f6b3a;
+  color: var(--g);
+}
+
+div[role="radiogroup"] label p {
+  font-family: "JetBrains Mono", monospace;
+  font-size: 0.82rem;
+}
+
+button[kind="primary"] {
+  background: var(--g);
+  color: #06210f;
+  border: 0;
+  font-family: "JetBrains Mono", monospace;
+  font-weight: 700;
+  letter-spacing: 0.07em;
+  border-radius: 10px;
+  padding: 0.55rem 1rem;
+}
+
+button[kind="primary"]:hover {
+  background: #6ee79a;
+  color: #06210f;
+}
+
+button[kind="secondary"] {
+  background: #0f141b;
+  border: 1px solid var(--line);
+  color: var(--txt);
+  font-family: "JetBrains Mono", monospace;
+  font-size: 0.8rem;
+  border-radius: 10px;
+}
+
+button[kind="secondary"]:hover {
+  border-color: var(--g);
+  color: var(--g);
+}
+
+div[data-baseweb="select"] > div,
+div[data-baseweb="input"] > div {
+  background: #0f141b;
+  border-color: var(--line);
+}
+
+.stSlider label p,
+.stSelectbox label p,
+.stMultiSelect label p,
+.stNumberInput label p {
+  color: var(--mut);
+  font-size: 0.86rem;
+}
+
+details {
+  background: #0f141b;
+  border: 1px solid var(--line) !important;
+  border-radius: 10px;
+}
+
+.tbl {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.86rem;
+}
+
+.tbl th {
+  font-family: "JetBrains Mono", monospace;
+  font-size: 0.7rem;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+  color: var(--mut);
+  text-align: left;
+  padding: 0.6rem 0.5rem;
+  border-bottom: 1px solid var(--line);
+}
+
+.tbl td {
+  padding: 0.65rem 0.5rem;
+  border-bottom: 1px solid #19212c;
+  font-family: "JetBrains Mono", monospace;
+}
+
+.tbl tr.best td {
+  color: var(--g);
+}
+
+.tbl td.nm {
+  font-family: "Inter", sans-serif;
+  font-weight: 600;
+}
+
+.pill {
+  display: inline-block;
+  font-family: "JetBrains Mono", monospace;
+  font-size: 0.7rem;
+  padding: 0.18rem 0.55rem;
+  border-radius: 999px;
+  border: 1px solid var(--line);
+  color: var(--mut);
+}
+
+.pill.ok {
+  color: var(--g);
+  border-color: #1f6b3a;
+  background: #11261a;
+}
+
+.pill.bad {
+  color: var(--r);
+  border-color: #6b2b2b;
+  background: #2a1313;
+}
+
+.chip-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0.5rem;
+}
+
+.chip {
+  display: flex;
+  justify-content: space-between;
+  gap: 0.5rem;
+  align-items: center;
+  font-family: "JetBrains Mono", monospace;
+  font-size: 0.8rem;
+  border: 1px solid var(--line);
+  background: #0f141b;
+  border-radius: 8px;
+  padding: 0.55rem 0.7rem;
+}
+
+.scroll-x {
+  overflow-x: auto;
+}
+
+@media (max-width: 900px) {
+  .block-container { padding: 0.6rem 0.6rem 2rem; }
+  .kpi-val { font-size: 1.35rem; }
+  .chip-grid { grid-template-columns: 1fr; }
+  .brand small { display: none; }
+}

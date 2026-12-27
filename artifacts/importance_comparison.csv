@@ -1,0 +1,11 @@
+,TabNet (attention mask),SHAP TabNet,SHAP MLP
+1,month,month,lng
+2,lng,pressure_in,lat
+3,lat,lng,month
+4,hour,lat,pressure_in
+5,pressure_in,hour,hour
+6,traffic_signal,traffic_signal,traffic_signal
+7,dayofweek,dayofweek,temperature_f
+8,sunrise_sunset_Day,crossing,sunrise_sunset_Day
+9,temperature_f,sunrise_sunset_Day,sunrise_sunset_Night
+10,wind_speed_mph,temperature_f,crossing
