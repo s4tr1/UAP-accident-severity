@@ -483,7 +483,7 @@ def page_qa():
     best = meta["best_model"]
     f1 = M[best]["F1 (macro)"]
 
-    head("Persiapan presentasi", "Q&A Asisten", color="g",
+    head("ringkasan", "deskripsi", color="g",
          sub="Ringkasan jawaban untuk pertanyaan yang paling mungkin muncul. Angka diambil dari hasil evaluasi di notebook.")
 
     qa = [
