@@ -1,4 +1,4 @@
-PAGES = ["Prediksi & SHAP", "Perbandingan Model", "EDA & Dataset", "Q&A Asisten"]
+PAGES = ["Prediksi & SHAP", "Perbandingan Model", "EDA & Dataset", "Ringkasan Proyek"]
 
 DAYS = ["Senin", "Selasa", "Rabu", "Kamis", "Jumat", "Sabtu", "Minggu"]
 
