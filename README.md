@@ -129,7 +129,7 @@ Hasil evaluasi pada data uji seimbang (30.000 baris, 7.500 per kelas):
 
 Aplikasi telah dideploy di Streamlit Community Cloud.
 
-**Tautan live demo:** https://uap-accident-severity-s7rfucj7tm2pc2kkckg8gs.streamlit.app
+**Tautan live demo:** https://uap-accident-severity-rml5fvnvgbp8wffi6xhybj.streamlit.app/
 
 ---
 
